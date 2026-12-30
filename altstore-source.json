@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.0",
+          "buildVersion": "8",
+          "date": "2026-12-31",
+          "size": 14885848,
+          "downloadURL": "https://github.com/JayantNagori-TAP/spendsense-releases/releases/download/v1.4.0/SpendSense.ipa",
+          "localizedDescription": "Payments in other currencies are recorded with an estimated rupee amount, and more kinds of bank message are understood.",
+          "minOSVersion": "17.2"
+        },
+        {
           "version": "1.3.3",
           "buildVersion": "7",
           "date": "2026-12-29",
