@@ -1,29 +1,38 @@
 {
-  "name": "SpendSense",
+  "name": "Autokharch",
   "identifier": "com.jayant.spendsense.source",
   "subtitle": "Personal expense tracker",
-  "description": "Builds of SpendSense. Add this source in SideStore or AltStore to install and get updates.",
-  "sourceURL": "https://raw.githubusercontent.com/JayantNagori-TAP/spendsense-releases/main/altstore-source.json",
-  "iconURL": "https://raw.githubusercontent.com/JayantNagori-TAP/spendsense-releases/main/icon.png",
+  "description": "Builds of Autokharch (called SpendSense up to 1.4.0). Add this source in SideStore or AltStore to install and get updates.",
+  "sourceURL": "https://raw.githubusercontent.com/Jayant-Nagori/spendsense-releases/main/altstore-source.json",
+  "iconURL": "https://raw.githubusercontent.com/Jayant-Nagori/spendsense-releases/main/icon.png",
   "tintColor": "#D6B97C",
   "apps": [
     {
-      "name": "SpendSense",
+      "name": "Autokharch",
       "bundleIdentifier": "com.jayant.spendsense",
       "developerName": "Jayant Nagori",
       "subtitle": "Where your money went, privately.",
       "localizedDescription": "Tracks UPI, bank and card payments from bank SMS (via a Shortcuts automation), asks what each payment was for and whether you split it, tracks investments and Splitwise balances, and answers questions about your money offline or with your own AI key. All data stays encrypted on the device; Face ID app lock.",
-      "iconURL": "https://raw.githubusercontent.com/JayantNagori-TAP/spendsense-releases/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/Jayant-Nagori/spendsense-releases/main/icon.png",
       "tintColor": "#D6B97C",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.1",
+          "buildVersion": "9",
+          "date": "2027-01-02",
+          "size": 14890541,
+          "downloadURL": "https://github.com/Jayant-Nagori/spendsense-releases/releases/download/v1.4.1/Autokharch.ipa",
+          "localizedDescription": "SpendSense is now Autokharch: same app, your data stays. A payment reported by several alerts is one entry, payments found in Gmail say Gmail, and more bank alerts are read.",
+          "minOSVersion": "17.2"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "8",
           "date": "2026-12-31",
           "size": 14885848,
-          "downloadURL": "https://github.com/JayantNagori-TAP/spendsense-releases/releases/download/v1.4.0/SpendSense.ipa",
+          "downloadURL": "https://github.com/Jayant-Nagori/spendsense-releases/releases/download/v1.4.0/SpendSense.ipa",
           "localizedDescription": "Payments in other currencies are recorded with an estimated rupee amount, and more kinds of bank message are understood.",
           "minOSVersion": "17.2"
         },
@@ -32,7 +41,7 @@
           "buildVersion": "7",
           "date": "2026-12-29",
           "size": 14837003,
-          "downloadURL": "https://github.com/JayantNagori-TAP/spendsense-releases/releases/download/v1.3.3/SpendSense.ipa",
+          "downloadURL": "https://github.com/Jayant-Nagori/spendsense-releases/releases/download/v1.3.3/SpendSense.ipa",
           "localizedDescription": "Self transfers and card bills no longer count as spending, possible duplicates are pointed out, export now includes investments, and payments in Ask answers can be opened and edited.",
           "minOSVersion": "17.2"
         },
@@ -41,7 +50,7 @@
           "buildVersion": "5",
           "date": "2026-11-06",
           "size": 14738365,
-          "downloadURL": "https://github.com/JayantNagori-TAP/spendsense-releases/releases/download/v1.3.1/SpendSense.ipa",
+          "downloadURL": "https://github.com/Jayant-Nagori/spendsense-releases/releases/download/v1.3.1/SpendSense.ipa",
           "localizedDescription": "Money received is no longer shown as a payment; the pop-up now works with app lock on Android 15 and later.",
           "minOSVersion": "17.2"
         },
@@ -50,7 +59,7 @@
           "buildVersion": "4",
           "date": "2026-10-27T06:32:32Z",
           "size": 14728656,
-          "downloadURL": "https://github.com/JayantNagori-TAP/spendsense-releases/releases/download/v1.3/SpendSense.ipa",
+          "downloadURL": "https://github.com/Jayant-Nagori/spendsense-releases/releases/download/v1.3/SpendSense.ipa",
           "localizedDescription": "Encrypted backup & restore, updates keep your data, cashback/offer messages no longer ask where you spent, spending by card & bank account, Splitwise import, faster payment pop-up.",
           "minOSVersion": "17.2"
         }
@@ -58,7 +67,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSFaceIDUsageDescription": "SpendSense uses Face ID to keep your finances private."
+          "NSFaceIDUsageDescription": "Autokharch uses Face ID to keep your finances private."
         }
       }
     }
